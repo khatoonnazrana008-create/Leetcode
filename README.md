@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/0001-two-sum) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -54,4 +55,12 @@
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/0703-kth-largest-element-in-a-stream) |
+## Two Pointers
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## String
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 <!---LeetCode Topics End-->
