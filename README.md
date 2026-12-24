@@ -6,11 +6,13 @@
 | ------- |
 | [0001-two-sum](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/0001-two-sum) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1331-rank-transform-of-an-array](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/0001-two-sum) |
+| [1331-rank-transform-of-an-array](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 ## Stack
 |  |
 | ------- |
@@ -80,4 +82,8 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/0023-merge-k-sorted-lists) |
+## Sorting
+|  |
+| ------- |
+| [1331-rank-transform-of-an-array](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 <!---LeetCode Topics End-->
