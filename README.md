@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/0001-two-sum) |
+| [0846-hand-of-straights](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/0846-hand-of-straights) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1331-rank-transform-of-an-array](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -12,6 +13,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/0001-two-sum) |
+| [0846-hand-of-straights](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/0846-hand-of-straights) |
 | [1331-rank-transform-of-an-array](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 ## Stack
 |  |
@@ -85,5 +87,10 @@
 ## Sorting
 |  |
 | ------- |
+| [0846-hand-of-straights](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/0846-hand-of-straights) |
 | [1331-rank-transform-of-an-array](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/1331-rank-transform-of-an-array) |
+## Greedy
+|  |
+| ------- |
+| [0846-hand-of-straights](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/0846-hand-of-straights) |
 <!---LeetCode Topics End-->
