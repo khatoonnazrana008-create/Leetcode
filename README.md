@@ -98,4 +98,20 @@
 |  |
 | ------- |
 | [0846-hand-of-straights](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/0846-hand-of-straights) |
+## Depth-First Search
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/0547-number-of-provinces) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/0547-number-of-provinces) |
+## Union-Find
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/0547-number-of-provinces) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
