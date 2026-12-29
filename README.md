@@ -72,6 +72,7 @@
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3894-traffic-signal-color](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
@@ -114,4 +115,12 @@
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/0547-number-of-provinces) |
+## Math
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/3894-traffic-signal-color) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/khatoonnazrana008-create/Leetcode/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
